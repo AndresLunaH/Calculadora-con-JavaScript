@@ -1,0 +1,123 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+#calculadora {
+    background: #2c3e50;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    width: 320px;
+    max-width: 90vw;
+}
+
+h1 {
+    color: #ecf0f1;
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+#pantalla {
+    width: 100%;
+    height: 70px;
+    font-size: 2.2em;
+    text-align: right;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 12px;
+    background: #34495e;
+    color: #ecf0f1;
+    box-shadow: inset 0 4px 8px rgba(0,0,0,0.3);
+    box-sizing: border-box;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 65px;
+    font-size: 1.5em;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.numero {
+    background: #3498db;
+    color: white;
+}
+
+.numero:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+.operacion {
+    background: #e74c3c;
+    color: white;
+}
+
+.operacion:hover {
+    background: #c0392b;
+    transform: translateY(-2px);
+}
+
+#igual {
+    background: #27ae60;
+    color: white;
+    grid-column: span 2;
+}
+
+#igual:hover {
+    background: #229954;
+    transform: translateY(-2px);
+}
+
+#limpiar {
+    background: #f39c12;
+    color: white;
+    grid-column: span 2;
+}
+
+#limpiar:hover {
+    background: #e67e22;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+    #calculadora {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 1.6em;
+    }
+    #pantalla {
+        font-size: 1.8em;
+        height: 60px;
+    }
+    button {
+        height: 55px;
+        font-size: 1.3em;
+    }
+}
